@@ -1,0 +1,38 @@
+# 总体结构 
+
+与[现有的example](https://maptalks.github.io/docs/examples/cn/index.html)一致
+
+左右两栏结构
+
+| 导航 | 示例内容
+
+# 导航栏设计
+
+导航栏和现有导航栏一致
+
+但需要增加maptalks的logo, 中文版/英文版的下拉选择框
+
+# 示例内容设计
+
+每个示例都包含下面四项内容
+
+结构可以参考[mapbox的example页](https://www.mapbox.com/mapbox-gl-js/example/data-driven-circle-colors/)
+
+与它不同的是, 我们的页面内容会多一些
+
+* 标题
+* 内容描述 (markdown)
+* 地图效果
+* 示例代码
+
+# 页面生成方式
+
+我们是用node程序自动生成example页面的, 所以需要考虑模板程序怎么编写更方便
+
+页面合成时, 程序会读取每个example, 把内容填到写好的模板里, 涉及到的资源如下:
+
+* 模板 example.hbs
+  * index.html
+  * index.css
+  * README.md / README-cn.md (中文版描述)
+ 
