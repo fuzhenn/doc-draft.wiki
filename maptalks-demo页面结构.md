@@ -6,6 +6,8 @@
 
 | 导航 | 示例内容
 
+需要做成响应式设计, 移动端也需要能顺畅浏览, 可以参考[mapbox的example页](https://www.mapbox.com/mapbox-gl-js/example/data-driven-circle-colors/)在移动端上的效果
+
 # 导航栏设计
 
 导航栏和现有导航栏一致
