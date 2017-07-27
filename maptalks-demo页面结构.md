@@ -16,14 +16,14 @@
 
 每个示例都包含下面四项内容
 
-结构可以参考[mapbox的example页](https://www.mapbox.com/mapbox-gl-js/example/data-driven-circle-colors/)
-
-与它不同的是, 我们的页面内容会多一些
-
 * 标题
 * 内容描述 (markdown)
 * 地图效果
 * 示例代码
+
+结构可以参考[mapbox的example页](https://www.mapbox.com/mapbox-gl-js/example/data-driven-circle-colors/)
+
+与它不同的是, 我们的页面内容会多一些, 但我们会控制长度, 不会太多
 
 # 页面生成方式
 
