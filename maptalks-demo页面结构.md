@@ -34,5 +34,6 @@
 * 模板 example.hbs
   * index.html
   * index.css
+  * index.js
   * README.md / README-cn.md (中文版描述)
  
