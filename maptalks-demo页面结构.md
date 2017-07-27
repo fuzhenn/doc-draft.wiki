@@ -37,3 +37,4 @@
   * index.js
   * README.md / README-cn.md (中文版描述)
  
+[参考源代码](https://github.com/maptalks/maptalks-demo/tree/master/src/examples/map/load)
