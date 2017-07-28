@@ -8,7 +8,7 @@
 
 需要做成响应式设计, 移动端也需要能顺畅浏览, 可以参考[mapbox的example页](https://www.mapbox.com/mapbox-gl-js/example/data-driven-circle-colors/)在移动端上的效果
 
-# 导航栏设计
+# 左边的导航栏设计
 
 导航栏和现有导航栏一致, 需增加:
 
@@ -17,7 +17,10 @@
 * 关键字查找文本框
 * demo列表不折叠, 字体和间距尽量缩小, 让一屏能展示尽量多的内容
 
-# 示例内容设计
+demo详细列表点击[这里](https://github.com/maptalks/maptalks-demo/wiki/demo-index)
+()不需要把列表填入页面, 我们会用程序生成)
+
+# 右边的示例内容设计
 
 每个示例都包含下面四项内容
 
