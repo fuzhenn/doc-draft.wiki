@@ -18,7 +18,7 @@
 * demo列表不折叠, 字体和间距尽量缩小, 让一屏能展示尽量多的内容
 
 demo详细列表点击[这里](https://github.com/maptalks/maptalks-demo/wiki/demo-index)
-()不需要把列表填入页面, 我们会用程序生成)
+(不需要把列表填入页面, 我们会用程序生成)
 
 # 右边的示例内容设计
 
