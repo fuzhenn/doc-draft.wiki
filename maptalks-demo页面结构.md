@@ -26,6 +26,7 @@ demo详细列表点击[这里](https://github.com/maptalks/maptalks-demo/wiki/de
 
 * 标题
 * 内容描述 (markdown)
+* 按钮(Source, Edit, Open, Copy)
 * 地图效果
 * 示例代码
 
