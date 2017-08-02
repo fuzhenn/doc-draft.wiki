@@ -22,7 +22,7 @@ demo详细列表点击[这里](https://github.com/maptalks/maptalks-demo/wiki/de
 
 # 右边的示例内容设计
 
-每个示例都包含下面四项内容
+每个示例都包含下面五项内容
 
 * 标题
 * 内容描述 (markdown)
