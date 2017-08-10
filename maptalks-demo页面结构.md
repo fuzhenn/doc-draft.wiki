@@ -16,6 +16,7 @@
 * 中文版/英文版的下拉选择框
 * 关键字查找文本框
 * demo列表不折叠, 字体和间距尽量缩小, 让一屏能展示尽量多的内容
+* 打包下载链接
 
 demo详细列表点击[这里](https://github.com/maptalks/maptalks-demo/wiki/demo-index)
 (不需要把列表填入页面, 我们会用程序生成)
