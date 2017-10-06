@@ -5,7 +5,7 @@
 ## Focuses
 
 * Integrated 2D/3D maps
-* Easy to extend and plugins development
+* Easy to develop plugins
 * Performance
 * Essential features
 
