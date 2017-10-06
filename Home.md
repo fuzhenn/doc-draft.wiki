@@ -1,14 +1,12 @@
 ![image](https://github.com/MapTalks/raster-collection/raw/master/screenshots/carto-dark.png)
 
-Maptalks is an open-source javascript library to create integrated 2D/3D maps.
+[Maptalks](https://maptalks.org) is an open-source javascript library to create integrated 2D/3D maps.
 
-## Introduction
-
-The ideas:
+## Focuses
 
 * Integrated 2D/3D maps
-* Easy to extend
-* Performant
+* Easy to extend and plugins development
+* Performance
 * Essential features
 
 ## Install
