@@ -1,13 +1,18 @@
 ![image](https://github.com/MapTalks/raster-collection/raw/master/screenshots/carto-dark.png)
 
-[Maptalks](https://maptalks.org) is an open-source javascript library to create integrated 2D/3D maps.
+[Maptalks](https://maptalks.org) is an open-source javascript library to create integrated 2D/3D maps. 
 
-## Focuses
+Maptalks brings data to maps by web standards, with Canvas, WebGL and other techniques like SVG/CSS3/HTML, and with full capabilities of modern browsers.
 
-* Integrated 2D/3D maps
-* Easy to develop plugins
-* Performance
-* Essential features
+It's easy to extend. You can add new features as a plugin like adding new methods, creating new layers or interactions, etc.
+
+This wiki focuses on advanced topics like guides of plugin development. For study of maptalks, you can refer to resources listed below.
+
+## Resources
+
+* [Examples](https://maptalks.github.io/examples/en/map/load/)
+* [API Reference](https://maptalks.github.io/maptalks.js/api/0.x/Map.html)
+* [Plugins](https://maptalks.org/plugins.html)
 
 ## Install
 
@@ -29,9 +34,59 @@ To install via NPM, you need to install [Node](http://www.nodejs.org) and then i
 npm install maptalks --save
 ```
 
-## Links
+## Supported Environments
 
-* [API Reference](https://maptalks.github.io/maptalks.js/api/0.x/Map.html)
-* [Symbol Reference](https://github.com/maptalks/maptalks.js/wiki/symbol-reference)
-* [Examples](https://maptalks.github.io/examples/en/map/load/)
-* [Plugins](https://maptalks.org/plugins.html)
+Maptalks supports the following browsers
+* Modern browsers: Chrome, Firefox, Edge, Safari
+* IE9+ (only IE11 for 3D features)
+* Mobilde browsers: android, iOS
+
+### Browsers
+
+In browsers, maptalks registers itself as a global namespace `maptalks`. 
+
+```HTML
+<script src="path/to/maptalks.js"></script>
+<script src="path/to/maptalks.heatmap.js"></script>
+<script>
+var map = new maptalks.Map('map', {
+  center :[0, 0],
+  zoom : 1 
+});
+
+//heatmap plugin extends maptalks with a new class HeatLayer
+var heatmapLayer = new maptalks.HeatLayer('h', data)
+.addTo(map);
+</script>
+```
+### Node
+
+On node, you can use any Canvas-compatible container to initialize maps, e.g. [node-canvas](https://github.com/Automattic/node-canvas).
+
+```javascript
+const maptalks = require('maptalks');
+const { createCanvas, loadImage } = require('canvas');
+const canvas = createCanvas(200, 200);
+
+const map = new maptalks.Map(canvas, {
+  center : [0, 0],
+  zoom : 1
+});
+```
+
+### ES Modules
+
+When it supports ES Modules, you can import maptalks's default bundle as a namespace.
+
+```javascript
+import * as maptalks from 'maptalks';
+//plugin's classes should be imported directly like
+import { ThreeLayer } from 'maptalks.three';
+
+const map = new Map(canvas, {
+  center : [0, 0],
+  zoom : 1
+});
+
+const layer = new ThreeLayer('three');
+```
