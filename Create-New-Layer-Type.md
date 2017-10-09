@@ -541,7 +541,7 @@ Please refer to [CanvasRenderer's API](https://maptalks.github.io/docs/api/rende
 
 ## Transpile to ES5
 
-We usually write layer(plugin)'s codes in ES6 grammar, so we need to transpile codes to ES5 for older browsers like IE9/10.
+We write layer(plugin)'s codes in ES6 grammar, so we need to transpile codes to ES5 for older browsers like IE9/10.
 
 Please refer to [[Begin Plugin Develop|begin-plugin-develop]] for more details.
 

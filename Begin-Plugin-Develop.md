@@ -196,7 +196,7 @@ Successful open source projects all use CI services for continuous integration, 
 
 # Share your plugin
 
-You can [submit a issue to us](https://github.com/maptalks/maptalks.github.io/issues/new) about your plugin, we will proudly publish it to our [web sites](https://maptalks.org/plugins.html).
+You can [submit an issue to us](https://github.com/maptalks/maptalks.github.io/issues/new) about your plugin, we will proudly publish it to our [web sites](https://maptalks.org/plugins.html).
 
 # Demo plugin project
 
