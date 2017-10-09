@@ -6,7 +6,7 @@
 
 ### Plugin Develop
 
-* [[Basics|basics-of-plugin]]
+* [[Basics|basics-of-plugin-develop]]
 * [[Begin Plugin Develop|begin-plugin-develop]]
 * [[Create new Layer Type|create-new-layer-type]]
 * [[Create new UI Component|create-new-ui-component]]

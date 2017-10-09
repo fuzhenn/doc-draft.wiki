@@ -675,7 +675,7 @@ Possible values of color:
 
 Value of All the symbol properties can be set to be a data type of function.
 
-Function is a data type derived from [mapbox-gl-style](https://www.mapbox.com/mapbox-gl-style-spec/), as it defines:
+Function is a data type derived from [mapbox-gl-style](https://www.mapbox.com/mapbox-gl-style-spec/) (version 0.18.0 with additional support of "identity"), as it defines:
 
 > A function allow you to make the appearance of a map feature change with the current zoom level and/or the feature's properties.
 
