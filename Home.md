@@ -39,7 +39,7 @@ npm install maptalks --save
 Maptalks supports the following browsers
 * Modern browsers: Chrome, Firefox, Edge, Safari
 * IE9+ (only IE11 for 3D features)
-* Mobilde browsers: android, iOS
+* Mobile browsers: android, iOS
 
 ### Browsers
 
@@ -61,7 +61,7 @@ var heatmapLayer = new maptalks.HeatLayer('h', data)
 ```
 ### Node
 
-On node, you can use any Canvas-compatible container to initialize maps, e.g. [node-canvas](https://github.com/Automattic/node-canvas).
+On node, you can use any canvas-compatible container to initialize maps, e.g. [node-canvas](https://github.com/Automattic/node-canvas).
 
 ```javascript
 const maptalks = require('maptalks');
@@ -76,7 +76,7 @@ const map = new maptalks.Map(canvas, {
 
 ### ES Modules
 
-When it supports ES Modules, you can import maptalks's default bundle as a namespace.
+If your enviroment supports ES Modules, you can import maptalks's default bundle as a namespace.
 
 ```javascript
 import * as maptalks from 'maptalks';

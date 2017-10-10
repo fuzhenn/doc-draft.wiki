@@ -68,6 +68,6 @@ class MyUI extends maptalks.ui.UIComponent {
 MyUI.mergeOptions(options);
 ```
 
-Check out the [live demo](https://maptalks.github.io/examples/cn/index.html#plugin,ui) here.
+Check out the [live demo](https://maptalks.github.io/examples/en/plugin-develop/ui/#plugin-develop_ui) here.
 
-The abstract Control class has some useful methods, please refer to [Control's API](https://maptalks.github.io/maptalks.js/api/ui.UIComponent.html) for more details.
+The abstract UIComponent class has some useful methods, please refer to [UIComponent's API](https://maptalks.org/maptalks.js/api/0.x/ui.UIComponent.html) for more details.

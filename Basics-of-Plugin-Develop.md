@@ -24,12 +24,14 @@ The benefits of plugins:
 
 Some cases that plugins can be used to:
 * Add new method to existing classes
+> e.g. [a plugin](https://github.com/fuzhenn/maptalks.isects.js/blob/master/maptalks.isects.js) to define a ``isects`` method on maptalks.Polygon to detect if it is [self-intersection](https://en.wikipedia.org/wiki/List_of_self-intersecting_polygons).
 * Create new layer type
+> e.g. create a [maptalks.HeatLayer](https://github.com/fuzhenn/maptalks.heatlayer.js) as a subclass of maptalks.Layer to draw heatmaps on a map.
 * Create new renderer for an existing layer
 * Create new geometry type
-* Create new map tool
-* Create new control type
-* Create new UI component type
+* Create new map tool, control or ui component
+* Create useful tools
+> e.g. [a player plugin](https://github.com/MapTalks/maptalks.routeplayer.js) for GPS routes playback.
 
 Plugins are published [here](https://maptalks.org/plugins.html). Welcome to create yours, and [share with us](https://github.com/maptalks/maptalks.github.io/issues/new).
 
@@ -46,6 +48,10 @@ Before begin to develop plugin, we assume you are familiar with:
 ## Object Oriented
 
 maptalks is an object oriented javascript library, organized with [classes](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Classes).
+
+If you are not familiar with object oriented javascript, you can read this article to have a basic overview before you start.
+
+* [Introduction to Object-Oriented JavaScript]https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript)
 
 ## maptalks.Class
 
