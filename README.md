@@ -55,4 +55,4 @@ Please see the [Contribution Guide](CONTRIBUTING.md).
 
 # Acknowledgments
 
-Maptalks is built based on giants. Please refer to [ACKNOWLEDGEMENT](ACKNOWLEDGEMENT.md) for details.
+Maptalks is built on the shoulders of giants. Please refer to [ACKNOWLEDGEMENT](ACKNOWLEDGEMENT.md) for details.
