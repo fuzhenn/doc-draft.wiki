@@ -14,24 +14,25 @@ You can use layers to draw simple points/lines/polygons, load 3D terrain data, o
 
 ## TileLayer
 
-[API](https://maptalks.github.io/maptalks.js/api/0.x/TileLayer.html) | [Examples](http://maptalks.github.io/examples/cn/tilelayer-projection/canvas-renderer/#tilelayer-projection_canvas-renderer)
+[API](https://maptalks.github.io/maptalks.js/api/0.x/TileLayer.html) | [Examples](http://maptalks.github.io/examples/en/tilelayer-projection/canvas-renderer/#tilelayer-projection_canvas-renderer)
 
+To display raster tiles, TileLayer uses different [[Tile System|tile-system]]([API](https://maptalks.github.io/docs/api/TileSystem.html)) to load tiles from different coordinate systems.
 
 ## VectorLayer
 
-[API](https://maptalks.github.io/maptalks.js/api/0.x/VectorLayer.html) | [Examples](http://maptalks.github.io/examples/cn/layer/vectorlayer-batch-add/#layer_vectorlayer-batch-add)
+[API](https://maptalks.github.io/maptalks.js/api/0.x/VectorLayer.html) | [Examples](http://maptalks.github.io/examples/en/layer/vectorlayer-batch-add/#layer_vectorlayer-batch-add)
 
 Load vector data including Marker, LineString, Polygon, MultiPoint, MultiLineString, MultiPolygon, GeometryCollection and extended geometries like Curve, Ellipse, Rectangle
 
 ## CanvasLayer
 
-[API](https://maptalks.github.io/maptalks.js/api/0.x/CanvasLayer.html) | [Examples](http://maptalks.github.io/examples/cn/layer/canvaslayer/#layer_canvaslayer)
+[API](https://maptalks.github.io/maptalks.js/api/0.x/CanvasLayer.html) | [Examples](http://maptalks.github.io/examples/en/layer/canvaslayer/#layer_canvaslayer)
 
 CanvasLayer is a HTML5 Canvas based layer, provides methods(prepareToDraw, draw) to manipulate canvas operations. It also provides some methods helpful for animations.
 
 ## ParticleLayer
 
-[API](https://maptalks.github.io/maptalks.js/api/0.x/ParticleLayer.html) | [Examples](http://maptalks.github.io/examples/cn/layer/particlelayer/#layer_particlelayer)
+[API](https://maptalks.github.io/maptalks.js/api/0.x/ParticleLayer.html) | [Examples](http://maptalks.github.io/examples/en/layer/particlelayer/#layer_particlelayer)
 
 A child layer of CanvasLayer, it encapsulate particle's paintinging, you can simply implement its `getParticles` method to draw various particles on map.
 
