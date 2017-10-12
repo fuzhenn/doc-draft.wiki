@@ -15,11 +15,11 @@ A light JavaScript library to create integrated 2D/3D maps.
 * **Feature Packed**: Essential features for the most mapping needs.
 * **Rich Styles**: Inspired by CartoCSS, style geometries with pattern fill, gradient color, SVG icons and composite symbols.
 
-# The Story
+## The Story
 
 maptalks.js was born in 2013, for a map-based project to help [YUM! China](http://www.yumchina.com/en/) to choose locations of KFC and PizzaHut restaurants. After verified in many projects from government depts and enterprises, in 2016, we did a complete rewrite with ES2015 and open source it, hoping it can make your life easier in mapping projects.
 
-# Resources
+## Resources
 
 * [Web Site](https://maptalks.org)
 * [Examples](https://maptalks.github.io/examples/en/map/load/)
@@ -27,30 +27,30 @@ maptalks.js was born in 2013, for a map-based project to help [YUM! China](http:
 * [Docs](https://github.com/maptalks/maptalks.js/wiki)
 * [Plugins](https://maptalks.org/plugins.html)
 
-# Supported Enviroments
+## Supported Enviroments
 
 * Modern browsers and IE9+ (only IE11 for 3D features)
 * Mobile browsers
 * Node >= 4.x
 * Electron
 
-# Tests
+## Tests
 
 maptalks.js is well tested against IE10, IE11, Firefox and Chrome by around 1.5K test cases running on CI services.
 
 IE9 is not covered by CI because testing continues to crash for some unknown reasons. Issues on IE9 will be taken care of case by case.
 
-# Plugin Development
+## Plugin Development
 
 It's easy and joyful to write plugins for maptalks, please check out [the tutorials](https://github.com/maptalks/maptalks.js) and begin to develop you own. And welcome to [share your works](https://github.com/maptalks/maptalks.github.io/issues/new) with us.
 
-# Contributing
+## Contributing
 
 We welcome any kind of contributions including issue reportings, pull requests, documentation corrections, feature requests and any other helps.
 
-## Contributing Code
+### Contributing Code
 Please see the [Contribution Guide](CONTRIBUTING.md).
 
-# Acknowledgments
+## Acknowledgments
 
 Maptalks is built on the shoulders of giants. Please refer to [ACKNOWLEDGEMENT](ACKNOWLEDGEMENT.md) for details.
