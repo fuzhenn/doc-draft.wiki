@@ -17,7 +17,7 @@ A light JavaScript library to create integrated 2D/3D maps.
 
 ## The Story
 
-maptalks.js was born in 2013, for a map-based project to help [YUM! China](http://www.yumchina.com/en/) to choose locations of KFC and PizzaHut restaurants. After verified in many projects from government depts and enterprises, in 2016, we did a complete rewrite with ES2015 and open source it, hoping it can make your life easier in mapping projects.
+maptalks.js was born in 2013, for a map-centric project to help [YUM! China](http://www.yumchina.com/en/) to choose locations of KFC and PizzaHut restaurants. After verified in many projects of government depts and enterprises, in 2016, we did a complete rewrite with ES2015 and open source it, hoping it can make your life easier in mapping projects.
 
 ## Resources
 
@@ -34,11 +34,7 @@ maptalks.js was born in 2013, for a map-based project to help [YUM! China](http:
 * Node >= 4.x
 * Electron
 
-## Tests
-
-maptalks.js is well tested against IE10, IE11, Firefox and Chrome by around 1.5K test cases running on CI services.
-
-IE9 is not covered by CI because testing continues to crash for some unknown reasons. Issues on IE9 will be taken care of case by case.
+maptalks.js is well tested against IE10, IE11, Firefox and Chrome by around 1.5K test cases running on CI services. IE9 is not covered by CI because testing continues to crash for some unknown reasons. Issues on IE9 will be taken care of case by case.
 
 ## Plugin Development
 
