@@ -10,7 +10,7 @@ A light JavaScript library to create integrated 2D/3D maps.
 
 * **2D/3D**: Integrated 2D/3D maps.
 * **Open and pluggable**: Easy to extend with techs you may love as [plugins](https://maptalks.org/plugins.html).
-* **Performant**: Can smoothly render tens of thousand geometries.
+* **Performant**: Can smoothly render tens of thousands of geometries.
 * **Simple**: Extremely easy to learn and use.
 * **Feature Packed**: Essential features for the most mapping needs.
 * **Rich Styles**: Inspired by CartoCSS, style geometries with pattern fill, gradient color, SVG icons and composite symbols.
