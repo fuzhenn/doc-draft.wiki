@@ -31,6 +31,6 @@ An example:
   MyControl.mergeOptions(options);
 ```
 
-Check out the [live demo](https://maptalks.github.io/examples/cn/index.html#plugin,control) here.
+Check out the [live demo](https://maptalks.org/examples/en/plugin-develop/control/#plugin-develop_control) here.
 
-The abstract Control class has some useful methods, please refer to [Control's API](https://maptalks.github.io/maptalks.js/api/control.Control.html) for more details.
+The abstract Control class has some useful methods, please refer to [Control's API](https://maptalks.github.io/maptalks.js/api/0.x/control.Control.html) for more details.

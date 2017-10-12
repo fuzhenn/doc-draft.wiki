@@ -1,6 +1,6 @@
 A map tool takes over interactions of a map to enable the map with more functions besides panning and zooming. For exmaple:
 
-* A **DrawTool** to draw circles/rectangles/sectors/linestrings/polygons on the map with mouse.
+* A **DrawTool** to draw circles/rectangles/linestrings/polygons on the map with mouse.
 * A **DistanceTool** to do measurements on the map with mouse.
 
 Same with controls, to create a map tool, the only thing you need to do is to extend maptalks.MapTool and add some interface methods:
@@ -53,3 +53,5 @@ var CustomTool = maptalks.MapTool.extend({
 
 var customTool = new CustomTool().addTo(map);
 ```
+
+Check out the [live demo](https://maptalks.org/examples/en/plugin-develop/maptool/#plugin-develop_maptool) here.

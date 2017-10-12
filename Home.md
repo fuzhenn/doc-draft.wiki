@@ -1,8 +1,8 @@
 ![image](https://github.com/MapTalks/raster-collection/raw/master/screenshots/carto-dark.png)
 
-[Maptalks](https://maptalks.org) is an open-source javascript library to create integrated 2D/3D maps. 
+[Maptalks](https://maptalks.org) is an open-source javascript library to create integrated 2D/3D maps with essential features for mapping projects.
 
-Maptalks brings data to maps by web standards, with Canvas, WebGL and other techniques like SVG/CSS3/HTML, and with full capabilities of modern browsers.
+Maptalks brings data to maps by web standards, with Canvas, WebGL and other techniques like SVG/CSS3/HTML, full capabilities of modern browsers.
 
 It's easy to extend. You can add new features as a plugin like adding new methods, creating new layers or interactions, etc.
 
@@ -28,7 +28,7 @@ download the [lastest release](https://github.com/maptalks/maptalks.js/releases)
 
 * NPM
  
-To install via NPM, you need to install [Node](http://www.nodejs.org) and then in shell:
+Install [Node](http://www.nodejs.org) and then in shell:
 
 ```shell
 npm install maptalks --save
@@ -37,9 +37,10 @@ npm install maptalks --save
 ## Supported Environments
 
 Maptalks supports the following browsers
-* Modern browsers: Chrome, Firefox, Edge, Safari
-* IE9+ (only IE11 for 3D features)
-* Mobile browsers: android, iOS
+* Modern browsers and IE9+ (only IE11 for 3D features)
+* Mobile browsers
+* Node >= 4.x
+* Electron
 
 ### Browsers
 
